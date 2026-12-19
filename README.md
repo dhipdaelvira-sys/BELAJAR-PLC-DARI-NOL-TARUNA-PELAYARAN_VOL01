@@ -1,0 +1,2 @@
+# BELAJAR-PLC-DARI-NOL-TARUNA-PELAYARAN_VOL01
+Belajar PLC dari Nol dengan Trainer Kit Omron CPM2A
